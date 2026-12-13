@@ -1,6 +1,6 @@
 # Outlook (sidecar integration)
 
-Integrator-facing: how Eepy Host wraps the upstream Microsoft Outlook MCP server. The user-facing connect guide is the [Outlook template page](Templates_Outlook.html).
+Integrator-facing: how Eepy Host wraps the upstream Microsoft Outlook MCP server. The user-facing connect guide is the [Outlook template page](Templates%20Outlook.html).
 
 ## Upstream
 

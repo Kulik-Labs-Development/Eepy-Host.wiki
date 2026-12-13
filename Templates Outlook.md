@@ -56,4 +56,4 @@ Generated from the live `tool_names` seed; if the seed changes, this table is re
 
 ## Integrator notes
 
-How Eepy Host wraps the upstream server (fork, pin, Dockerfile, credential path, gotchas) lives on the [Outlook sidecar integration page](Sidecar_Integrations_Outlook.html).
+How Eepy Host wraps the upstream server (fork, pin, Dockerfile, credential path, gotchas) lives on the [Outlook sidecar integration page](Sidecar%20Integrations%20Outlook.html).
